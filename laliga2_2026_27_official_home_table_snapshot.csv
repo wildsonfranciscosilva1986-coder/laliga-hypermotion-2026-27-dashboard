@@ -1,23 +1,23 @@
 ﻿position,team,short,played,won,drawn,lost,goals_for,goals_against,goal_difference,points,competition_zone
-1,UD Almería,ALM,7,6,1,0,17,6,11,19,Ascenso
-2,Burgos CF,BUR,8,5,2,1,13,8,5,17,Promoción ascenso
-3,RCD Mallorca,MLL,7,5,1,1,15,6,9,16,
-4,Girona FC,GIR,8,4,2,2,16,7,9,14,Promoción ascenso
-5,Granada CF,GRA,6,4,1,1,10,5,5,13,Promoción ascenso
-6,Real Valladolid CF,VLL,7,4,0,3,15,11,4,12,
-7,CD Tenerife,TEN,7,3,3,1,9,5,4,12,
-8,CE Sabadell,SAB,6,3,3,0,8,4,4,12,
-9,SD Eibar,EIB,7,3,3,1,11,8,3,12,Promoción ascenso
-10,Córdoba CF,COR,6,4,0,2,11,8,3,12,
-11,CD Castellón,CAS,5,3,2,0,12,1,11,11,Ascenso
+1,Burgos CF,BUR,9,6,2,1,14,8,6,20,Promoción ascenso
+2,UD Almería,ALM,7,6,1,0,17,6,11,19,Ascenso
+3,Girona FC,GIR,9,5,2,2,18,8,10,17,Promoción ascenso
+4,RCD Mallorca,MLL,7,5,1,1,15,6,9,16,Promoción ascenso
+5,Córdoba CF,COR,7,5,0,2,14,8,6,15,
+6,CD Castellón,CAS,6,4,2,0,14,1,13,14,Ascenso
+7,Granada CF,GRA,6,4,1,1,10,5,5,13,Promoción ascenso
+8,CE Sabadell,SAB,7,3,4,0,9,5,4,13,
+9,CD Tenerife,TEN,8,3,4,1,9,5,4,13,
+10,Real Valladolid CF,VLL,7,4,0,3,15,11,4,12,
+11,SD Eibar,EIB,7,3,3,1,11,8,3,12,
 12,CD Eldense,ELD,7,3,2,2,11,8,3,11,
 13,UD Las Palmas,LPA,7,3,2,2,8,8,0,11,
-14,CD Leganés,LEG,7,3,1,3,9,10,-1,10,
-15,Real Sporting,SPO,7,3,1,3,7,8,-1,10,
-16,Celta Fortuna,CEF,7,2,3,2,13,13,0,9,
+14,Celta Fortuna,CEF,8,2,4,2,14,14,0,10,
+15,CD Leganés,LEG,7,3,1,3,9,10,-1,10,
+16,Real Sporting,SPO,8,3,1,4,7,10,-3,10,
 17,Albacete BP,ALB,7,3,0,4,8,9,-1,9,Descenso
-18,Cádiz CF,CAD,8,2,2,4,10,8,2,8,Descenso
+18,Cádiz CF,CAD,8,2,2,4,10,8,2,8,
 19,Real Oviedo,OVI,7,2,2,3,8,7,1,8,
-20,FC Andorra,AND,6,2,0,4,10,11,-1,6,Descenso
-21,R. Sociedad B,RSB,7,1,2,4,8,12,-4,5,
-22,AD Ceuta FC,CEU,7,1,1,5,6,12,-6,4,Descenso
+20,FC Andorra,AND,7,2,0,5,11,14,-3,6,Descenso
+21,R. Sociedad B,RSB,8,1,2,5,8,15,-7,5,Descenso
+22,AD Ceuta FC,CEU,8,1,1,6,8,15,-7,4,Descenso

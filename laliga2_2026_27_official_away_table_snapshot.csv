@@ -1,23 +1,23 @@
 ﻿position,team,short,played,won,drawn,lost,goals_for,goals_against,goal_difference,points,competition_zone
 1,CD Castellón,CAS,8,6,1,1,12,4,8,19,Ascenso
-2,UD Almería,ALM,7,4,1,2,9,5,4,13,Ascenso
-3,Granada CF,GRA,7,4,1,2,11,9,2,13,Promoción ascenso
-4,Real Oviedo,OVI,7,4,1,2,12,11,1,13,
-5,Real Sporting,SPO,7,4,1,2,9,9,0,13,
-6,SD Eibar,EIB,6,4,0,2,11,7,4,12,Promoción ascenso
-7,Girona FC,GIR,6,3,1,2,8,6,2,10,Promoción ascenso
-8,UD Las Palmas,LPA,7,3,0,4,11,14,-3,9,
-9,Córdoba CF,COR,8,2,2,4,14,17,-3,8,
-10,R. Sociedad B,RSB,7,2,2,3,9,12,-3,8,
-11,RCD Mallorca,MLL,6,1,4,1,3,4,-1,7,
-12,Burgos CF,BUR,6,2,1,3,7,9,-2,7,Promoción ascenso
-13,Real Valladolid CF,VLL,7,1,3,3,7,10,-3,6,
-14,CD Tenerife,TEN,6,1,3,2,8,12,-4,6,
-15,CE Sabadell,SAB,8,1,3,4,4,9,-5,6,
-16,CD Eldense,ELD,7,2,0,5,4,11,-7,6,
-17,FC Andorra,AND,7,1,2,4,8,13,-5,5,Descenso
-18,CD Leganés,LEG,7,1,2,4,5,14,-9,5,
-19,Celta Fortuna,CEF,7,1,1,5,6,13,-7,4,
-20,Albacete BP,ALB,7,1,1,5,6,15,-9,4,Descenso
-21,Cádiz CF,CAD,6,0,3,3,7,11,-4,3,Descenso
+2,UD Almería,ALM,8,5,1,2,12,7,5,16,Ascenso
+3,Granada CF,GRA,8,4,2,2,12,10,2,14,Promoción ascenso
+4,Real Sporting,SPO,7,4,1,2,9,9,0,13,
+5,Real Oviedo,OVI,8,4,1,3,12,14,-2,13,
+6,SD Eibar,EIB,7,4,0,3,12,9,3,12,
+7,UD Las Palmas,LPA,8,4,0,4,13,14,-1,12,
+8,Girona FC,GIR,6,3,1,2,8,6,2,10,Promoción ascenso
+9,RCD Mallorca,MLL,7,1,5,1,3,4,-1,8,Promoción ascenso
+10,Córdoba CF,COR,8,2,2,4,14,17,-3,8,
+11,R. Sociedad B,RSB,7,2,2,3,9,12,-3,8,Descenso
+12,CD Leganés,LEG,8,2,2,4,8,15,-7,8,
+13,Burgos CF,BUR,6,2,1,3,7,9,-2,7,Promoción ascenso
+14,Real Valladolid CF,VLL,8,1,4,3,8,11,-3,7,
+15,Cádiz CF,CAD,7,1,3,3,10,11,-1,6,
+16,CD Tenerife,TEN,6,1,3,2,8,12,-4,6,
+17,CE Sabadell,SAB,8,1,3,4,4,9,-5,6,
+18,CD Eldense,ELD,8,2,0,6,4,13,-9,6,
+19,FC Andorra,AND,7,1,2,4,8,13,-5,5,Descenso
+20,Celta Fortuna,CEF,7,1,1,5,6,13,-7,4,
+21,Albacete BP,ALB,8,1,1,6,6,16,-10,4,Descenso
 22,AD Ceuta FC,CEU,7,0,1,6,4,20,-16,1,Descenso

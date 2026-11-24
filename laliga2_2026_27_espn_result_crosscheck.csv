@@ -150,3 +150,14 @@
 102774,14,2026-11-15,SD Eibar,1,1,Cádiz CF,1,1,STATUS_FULL_TIME,True,401883117,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261115
 102775,14,2026-11-15,CD Eldense,2,2,CE Sabadell,0,0,STATUS_FULL_TIME,True,401883137,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261115
 102772,14,2026-11-16,Albacete BP,1,1,Celta Fortuna,0,0,STATUS_FULL_TIME,True,401883305,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261116
+102783,15,2026-11-20,FC Andorra,1,1,CD Leganés,3,3,STATUS_FULL_TIME,True,401883112,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261120
+102791,15,2026-11-21,CE Sabadell,1,1,Granada CF,1,1,STATUS_FULL_TIME,True,401882299,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261121
+102790,15,2026-11-21,R. Sociedad B,0,0,Cádiz CF,3,3,STATUS_FULL_TIME,True,401883108,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261121
+102785,15,2026-11-21,CD Castellón,2,2,CD Eldense,0,0,STATUS_FULL_TIME,True,401882301,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261121
+102793,15,2026-11-21,CD Tenerife,0,0,RCD Mallorca,0,0,STATUS_FULL_TIME,True,401883107,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261121
+102788,15,2026-11-22,Córdoba CF,3,3,Real Oviedo,0,0,STATUS_FULL_TIME,True,401882300,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261122
+102792,15,2026-11-22,Real Sporting,0,0,UD Las Palmas,2,2,STATUS_FULL_TIME,True,401882298,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261122
+102786,15,2026-11-22,Celta Fortuna,1,1,Real Valladolid CF,1,1,STATUS_FULL_TIME,True,401883304,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261122
+102789,15,2026-11-22,Girona FC,2,2,SD Eibar,1,1,STATUS_FULL_TIME,True,401883109,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261122
+102784,15,2026-11-22,Burgos CF,1,1,Albacete BP,0,0,STATUS_FULL_TIME,True,401883111,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261122
+102787,15,2026-11-23,AD Ceuta FC,2,2,UD Almería,3,3,STATUS_FULL_TIME,True,401883110,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261123
