@@ -161,3 +161,7 @@
 102789,15,2026-11-22,Girona FC,2,2,SD Eibar,1,1,STATUS_FULL_TIME,True,401883109,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261122
 102784,15,2026-11-22,Burgos CF,1,1,Albacete BP,0,0,STATUS_FULL_TIME,True,401883111,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261122
 102787,15,2026-11-23,AD Ceuta FC,2,2,UD Almería,3,3,STATUS_FULL_TIME,True,401883110,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261123
+102800,16,2026-11-27,CD Leganés,0,0,CE Sabadell,0,0,STATUS_FULL_TIME,True,401883102,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261127
+102801,16,2026-11-28,UD Las Palmas,4,4,FC Andorra,1,1,STATUS_FULL_TIME,True,401883101,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261128
+102794,16,2026-11-28,Albacete BP,4,4,CD Tenerife,0,0,STATUS_FULL_TIME,True,401882297,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261128
+102798,16,2026-11-28,CD Eldense,3,3,Girona FC,2,2,STATUS_FULL_TIME,True,401882296,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261128

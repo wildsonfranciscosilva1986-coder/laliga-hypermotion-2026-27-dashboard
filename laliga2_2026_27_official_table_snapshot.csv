@@ -1,23 +1,23 @@
 ﻿position,team,short,played,won,drawn,lost,goals_for,goals_against,goal_difference,points,competition_zone
 1,UD Almería,ALM,15,11,2,2,29,13,16,35,Ascenso
 2,CD Castellón,CAS,14,10,3,1,26,5,21,33,Ascenso
-3,Girona FC,GIR,15,8,3,4,26,14,12,27,Promoción ascenso
+3,Girona FC,GIR,16,8,3,5,28,17,11,27,Promoción ascenso
 4,Granada CF,GRA,14,8,3,3,22,15,7,27,Promoción ascenso
 5,Burgos CF,BUR,15,8,3,4,21,17,4,27,Promoción ascenso
-6,RCD Mallorca,MLL,14,6,6,2,18,10,8,24,Promoción ascenso
-7,SD Eibar,EIB,14,7,3,4,23,17,6,24,
-8,Córdoba CF,COR,15,7,2,6,28,25,3,23,
-9,UD Las Palmas,LPA,15,7,2,6,21,22,-1,23,
+6,UD Las Palmas,LPA,16,8,2,6,25,23,2,26,Promoción ascenso
+7,RCD Mallorca,MLL,14,6,6,2,18,10,8,24,
+8,SD Eibar,EIB,14,7,3,4,23,17,6,24,
+9,Córdoba CF,COR,15,7,2,6,28,25,3,23,
 10,Real Sporting,SPO,15,7,2,6,16,19,-3,23,
 11,Real Oviedo,OVI,15,6,3,6,20,21,-1,21,
-12,Real Valladolid CF,VLL,15,5,4,6,23,22,1,19,
-13,CD Tenerife,TEN,14,4,7,3,17,17,0,19,
-14,CE Sabadell,SAB,15,4,7,4,13,14,-1,19,
-15,CD Leganés,LEG,15,5,3,7,17,25,-8,18,
-16,CD Eldense,ELD,15,5,2,8,15,21,-6,17,
-17,Cádiz CF,CAD,15,3,5,7,20,19,1,14,
-18,Celta Fortuna,CEF,15,3,5,7,20,27,-7,14,
-19,R. Sociedad B,RSB,15,3,4,8,17,27,-10,13,Descenso
-20,Albacete BP,ALB,15,4,1,10,14,25,-11,13,Descenso
-21,FC Andorra,AND,14,3,2,9,19,27,-8,11,Descenso
+12,CE Sabadell,SAB,16,4,8,4,13,14,-1,20,
+13,CD Eldense,ELD,16,6,2,8,18,23,-5,20,
+14,Real Valladolid CF,VLL,15,5,4,6,23,22,1,19,
+15,CD Tenerife,TEN,15,4,7,4,17,21,-4,19,
+16,CD Leganés,LEG,16,5,4,7,17,25,-8,19,
+17,Albacete BP,ALB,16,5,1,10,18,25,-7,16,
+18,Cádiz CF,CAD,15,3,5,7,20,19,1,14,
+19,Celta Fortuna,CEF,15,3,5,7,20,27,-7,14,Descenso
+20,R. Sociedad B,RSB,15,3,4,8,17,27,-10,13,Descenso
+21,FC Andorra,AND,15,3,2,10,20,31,-11,11,Descenso
 22,AD Ceuta FC,CEU,15,1,2,12,12,35,-23,5,Descenso

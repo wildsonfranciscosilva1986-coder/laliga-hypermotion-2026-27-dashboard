@@ -5,19 +5,19 @@
 4,Real Sporting,SPO,7,4,1,2,9,9,0,13,
 5,Real Oviedo,OVI,8,4,1,3,12,14,-2,13,
 6,SD Eibar,EIB,7,4,0,3,12,9,3,12,
-7,UD Las Palmas,LPA,8,4,0,4,13,14,-1,12,
-8,Girona FC,GIR,6,3,1,2,8,6,2,10,Promoción ascenso
-9,RCD Mallorca,MLL,7,1,5,1,3,4,-1,8,Promoción ascenso
-10,Córdoba CF,COR,8,2,2,4,14,17,-3,8,
-11,R. Sociedad B,RSB,7,2,2,3,9,12,-3,8,Descenso
-12,CD Leganés,LEG,8,2,2,4,8,15,-7,8,
-13,Burgos CF,BUR,6,2,1,3,7,9,-2,7,Promoción ascenso
+7,UD Las Palmas,LPA,8,4,0,4,13,14,-1,12,Promoción ascenso
+8,Girona FC,GIR,7,3,1,3,10,9,1,10,Promoción ascenso
+9,RCD Mallorca,MLL,7,1,5,1,3,4,-1,8,
+10,Burgos CF,BUR,7,2,2,3,7,9,-2,8,Promoción ascenso
+11,Córdoba CF,COR,8,2,2,4,14,17,-3,8,
+12,R. Sociedad B,RSB,7,2,2,3,9,12,-3,8,Descenso
+13,CD Leganés,LEG,8,2,2,4,8,15,-7,8,
 14,Real Valladolid CF,VLL,8,1,4,3,8,11,-3,7,
-15,Cádiz CF,CAD,7,1,3,3,10,11,-1,6,
-16,CD Tenerife,TEN,6,1,3,2,8,12,-4,6,
-17,CE Sabadell,SAB,8,1,3,4,4,9,-5,6,
+15,CE Sabadell,SAB,9,1,4,4,4,9,-5,7,
+16,Cádiz CF,CAD,7,1,3,3,10,11,-1,6,
+17,CD Tenerife,TEN,7,1,3,3,8,16,-8,6,
 18,CD Eldense,ELD,8,2,0,6,4,13,-9,6,
-19,FC Andorra,AND,7,1,2,4,8,13,-5,5,Descenso
-20,Celta Fortuna,CEF,7,1,1,5,6,13,-7,4,
-21,Albacete BP,ALB,8,1,1,6,6,16,-10,4,Descenso
+19,FC Andorra,AND,8,1,2,5,9,17,-8,5,Descenso
+20,Celta Fortuna,CEF,7,1,1,5,6,13,-7,4,Descenso
+21,Albacete BP,ALB,8,1,1,6,6,16,-10,4,
 22,AD Ceuta FC,CEU,7,0,1,6,4,20,-16,1,Descenso
