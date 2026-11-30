@@ -1,23 +1,23 @@
 ﻿position,team,short,played,won,drawn,lost,goals_for,goals_against,goal_difference,points,competition_zone
-1,Burgos CF,BUR,9,6,2,1,14,8,6,20,Promoción ascenso
-2,UD Almería,ALM,7,6,1,0,17,6,11,19,Ascenso
+1,UD Almería,ALM,8,7,1,0,18,6,12,22,Ascenso
+2,Burgos CF,BUR,9,6,2,1,14,8,6,20,Promoción ascenso
 3,Girona FC,GIR,9,5,2,2,18,8,10,17,Promoción ascenso
-4,RCD Mallorca,MLL,7,5,1,1,15,6,9,16,
-5,Córdoba CF,COR,7,5,0,2,14,8,6,15,
-6,CD Castellón,CAS,6,4,2,0,14,1,13,14,Ascenso
-7,CD Eldense,ELD,8,4,2,2,14,10,4,14,
-8,UD Las Palmas,LPA,8,4,2,2,12,9,3,14,Promoción ascenso
-9,Granada CF,GRA,6,4,1,1,10,5,5,13,Promoción ascenso
-10,CE Sabadell,SAB,7,3,4,0,9,5,4,13,
-11,CD Tenerife,TEN,8,3,4,1,9,5,4,13,
-12,SD Eibar,EIB,8,3,4,1,11,8,3,13,
-13,Real Valladolid CF,VLL,7,4,0,3,15,11,4,12,
+4,RCD Mallorca,MLL,8,5,2,1,15,6,9,17,
+5,Granada CF,GRA,7,5,1,1,13,6,7,16,Promoción ascenso
+6,Real Valladolid CF,VLL,8,5,0,3,18,12,6,15,
+7,SD Eibar,EIB,8,4,3,1,14,8,6,15,Promoción ascenso
+8,Córdoba CF,COR,7,5,0,2,14,8,6,15,
+9,CD Castellón,CAS,6,4,2,0,14,1,13,14,Ascenso
+10,CD Eldense,ELD,8,4,2,2,14,10,4,14,
+11,UD Las Palmas,LPA,8,4,2,2,12,9,3,14,
+12,CE Sabadell,SAB,7,3,4,0,9,5,4,13,
+13,CD Tenerife,TEN,8,3,4,1,9,5,4,13,
 14,Albacete BP,ALB,8,4,0,4,12,9,3,12,
 15,CD Leganés,LEG,8,3,2,3,9,10,-1,11,
-16,Celta Fortuna,CEF,8,2,4,2,14,14,0,10,Descenso
+16,Celta Fortuna,CEF,8,2,4,2,14,14,0,10,
 17,Real Sporting,SPO,8,3,1,4,7,10,-3,10,
-18,Cádiz CF,CAD,8,2,2,4,10,8,2,8,
-19,Real Oviedo,OVI,7,2,2,3,8,7,1,8,
+18,Real Oviedo,OVI,8,2,3,3,10,9,1,9,
+19,Cádiz CF,CAD,9,2,2,5,11,11,0,8,Descenso
 20,FC Andorra,AND,7,2,0,5,11,14,-3,6,Descenso
 21,R. Sociedad B,RSB,8,1,2,5,8,15,-7,5,Descenso
 22,AD Ceuta FC,CEU,8,1,1,6,8,15,-7,4,Descenso
