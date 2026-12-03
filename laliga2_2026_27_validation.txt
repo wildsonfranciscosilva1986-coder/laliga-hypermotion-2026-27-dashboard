@@ -1,4 +1,4 @@
-LALIGA HYPERMOTION 2026/27 validation — cutoff 2026-12-02 03:48 America/Sao_Paulo
+LALIGA HYPERMOTION 2026/27 validation — cutoff 2026-12-03 08:23 America/Sao_Paulo
 Official calendar: 462/462 fixtures; 42 matchdays × 11 fixtures; 22 clubs; each club plays 21 home and 21 away.
 Statuses: 173 confirmed final scores; 0 active fixture excluded; 289 future/unstarted; 0 abandoned.
 Overview KPIs from finals only: 471 goals (2.72/match); BTTS 91/173 (52.6%); Over 2.5 89/173 (51.4%); home/draw/away 80/40/53.
