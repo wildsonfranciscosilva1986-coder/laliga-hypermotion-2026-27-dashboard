@@ -172,3 +172,14 @@
 102796,16,2026-11-29,Cádiz CF,1,1,Córdoba CF,3,3,STATUS_FULL_TIME,True,401883105,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261129
 102795,16,2026-11-29,UD Almería,1,1,Real Sporting,0,0,STATUS_FULL_TIME,True,401883106,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261129
 102803,16,2026-11-30,Real Oviedo,2,2,Celta Fortuna,2,2,STATUS_FULL_TIME,True,401883303,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261130
+102812,17,2026-12-05,R. Sociedad B,2,2,CD Leganés,0,0,STATUS_FULL_TIME,True,401883096,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261205
+102813,17,2026-12-05,CE Sabadell,0,0,SD Eibar,0,0,STATUS_FULL_TIME,True,401882291,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261205
+102805,17,2026-12-05,FC Andorra,1,1,Real Oviedo,0,0,STATUS_FULL_TIME,True,401882294,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261205
+102815,17,2026-12-05,CD Tenerife,1,1,CD Eldense,1,1,STATUS_FULL_TIME,True,401883095,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261205
+102808,17,2026-12-06,Celta Fortuna,0,0,RCD Mallorca,1,1,STATUS_FULL_TIME,True,401883302,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261206
+102807,17,2026-12-06,CD Castellón,2,2,UD Almería,0,0,STATUS_FULL_TIME,True,401883099,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261206
+102809,17,2026-12-06,AD Ceuta FC,0,0,Albacete BP,0,0,STATUS_FULL_TIME,True,401882292,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261206
+102814,17,2026-12-06,Real Sporting,0,0,Granada CF,0,0,STATUS_FULL_TIME,True,401882290,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261206
+102811,17,2026-12-06,Girona FC,2,2,Real Valladolid CF,0,0,STATUS_FULL_TIME,True,401883097,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261206
+102806,17,2026-12-07,Burgos CF,4,4,Cádiz CF,3,3,STATUS_FULL_TIME,True,401882293,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261207
+102810,17,2026-12-07,Córdoba CF,4,4,UD Las Palmas,1,1,STATUS_FULL_TIME,True,401883098,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261207
