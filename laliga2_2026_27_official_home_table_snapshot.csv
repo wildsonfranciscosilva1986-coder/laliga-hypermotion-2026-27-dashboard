@@ -1,11 +1,11 @@
 ﻿position,team,short,played,won,drawn,lost,goals_for,goals_against,goal_difference,points,competition_zone
 1,Burgos CF,BUR,10,7,2,1,18,11,7,23,Promoción ascenso
 2,UD Almería,ALM,8,7,1,0,18,6,12,22,Ascenso
-3,Girona FC,GIR,10,6,2,2,20,8,12,20,Promoción ascenso
-4,Córdoba CF,COR,8,6,0,2,18,9,9,18,Promoción ascenso
-5,CD Castellón,CAS,7,5,2,0,16,1,15,17,Ascenso
+3,CD Castellón,CAS,8,6,2,0,18,1,17,20,Ascenso
+4,Girona FC,GIR,10,6,2,2,20,8,12,20,Promoción ascenso
+5,Córdoba CF,COR,8,6,0,2,18,9,9,18,Promoción ascenso
 6,RCD Mallorca,MLL,8,5,2,1,15,6,9,17,
-7,Granada CF,GRA,7,5,1,1,13,6,7,16,Promoción ascenso
+7,Granada CF,GRA,8,5,1,2,13,8,5,16,Promoción ascenso
 8,Real Valladolid CF,VLL,8,5,0,3,18,12,6,15,
 9,SD Eibar,EIB,8,4,3,1,14,8,6,15,
 10,CD Eldense,ELD,8,4,2,2,14,10,4,14,
@@ -13,11 +13,11 @@
 12,CE Sabadell,SAB,8,3,5,0,9,5,4,14,
 13,UD Las Palmas,LPA,8,4,2,2,12,9,3,14,
 14,Albacete BP,ALB,8,4,0,4,12,9,3,12,
-15,CD Leganés,LEG,8,3,2,3,9,10,-1,11,
-16,Real Sporting,SPO,9,3,2,4,7,10,-3,11,
-17,Celta Fortuna,CEF,9,2,4,3,14,15,-1,10,Descenso
-18,Real Oviedo,OVI,8,2,3,3,10,9,1,9,
-19,FC Andorra,AND,8,3,0,5,12,14,-2,9,Descenso
+15,FC Andorra,AND,9,4,0,5,13,14,-1,12,
+16,CD Leganés,LEG,8,3,2,3,9,10,-1,11,
+17,Real Sporting,SPO,9,3,2,4,7,10,-3,11,
+18,Celta Fortuna,CEF,9,2,4,3,14,15,-1,10,Descenso
+19,Real Oviedo,OVI,8,2,3,3,10,9,1,9,
 20,Cádiz CF,CAD,9,2,2,5,11,11,0,8,Descenso
-21,R. Sociedad B,RSB,9,2,2,5,10,15,-5,8,
+21,R. Sociedad B,RSB,9,2,2,5,10,15,-5,8,Descenso
 22,AD Ceuta FC,CEU,9,1,2,6,8,15,-7,5,Descenso

@@ -139,6 +139,9 @@
 102771,13,2026-11-08,Real Sporting,1,1,Real Valladolid CF,2,2,STATUS_FULL_TIME,True,401883138,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261108
 102770,13,2026-11-09,CE Sabadell,0,0,R. Sociedad B,0,0,STATUS_FULL_TIME,True,401883139,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261109
 102769,13,2026-11-09,UD Las Palmas,2,2,CD Eldense,0,0,STATUS_FULL_TIME,True,401883140,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261109
+102761,13,2026-12-09,FC Andorra,1,1,RCD Mallorca,0,0,STATUS_FULL_TIME,True,401883122,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261209
+102764,13,2026-12-09,CD Castellón,2,2,SD Eibar,0,0,STATUS_FULL_TIME,True,401883120,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261209
+102767,13,2026-12-09,Granada CF,0,0,CD Tenerife,2,2,STATUS_FULL_TIME,True,401883142,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261209
 102777,14,2026-11-13,CD Leganés,3,3,Burgos CF,1,1,STATUS_FULL_TIME,True,401883136,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261113
 102782,14,2026-11-14,Real Valladolid CF,0,0,CD Castellón,1,1,STATUS_FULL_TIME,True,401883114,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261114
 102780,14,2026-11-14,R. Sociedad B,2,2,Real Sporting,2,2,STATUS_FULL_TIME,True,401883134,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261114

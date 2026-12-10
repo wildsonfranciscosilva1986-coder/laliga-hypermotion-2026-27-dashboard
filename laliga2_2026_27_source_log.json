@@ -1,13 +1,13 @@
 {
   "competition": "LALIGA HYPERMOTION 2026/27 only",
-  "requested_cutoff": "2026-12-08 18:17 America/Sao_Paulo",
-  "data_capture": "2026-12-08 18:17 America/Sao_Paulo",
+  "requested_cutoff": "2026-12-09 20:59 America/Sao_Paulo",
+  "data_capture": "2026-12-09 20:59 America/Sao_Paulo",
   "sources": [
     {
       "name": "LALIGA official HYPERMOTION calendar and results by jornada",
       "url_pattern": "https://www.laliga.com/laliga-hypermotion/resultados/2026-27/jornada-{1..42}",
       "fixture_count": 462,
-      "confirmed_final_scores": 184,
+      "confirmed_final_scores": 187,
       "snapshot_file": "laliga2_2026_27_matches_official.csv"
     },
     {
@@ -23,9 +23,9 @@
     {
       "name": "ESPN independent scoreboard",
       "url_pattern": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=YYYYMMDD",
-      "scoreboard_dates_queried": 97,
-      "finished_results_checked": 184,
-      "identical_final_scores": 184,
+      "scoreboard_dates_queried": 99,
+      "finished_results_checked": 187,
+      "identical_final_scores": 187,
       "missing_or_mismatched": 0,
       "score_snapshot": "laliga2_2026_27_espn_result_crosscheck.csv",
       "table_snapshot": "espn_2026_27_standings_from_scores.csv"

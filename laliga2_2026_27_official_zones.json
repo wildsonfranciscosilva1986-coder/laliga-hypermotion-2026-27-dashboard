@@ -56,6 +56,20 @@
   "official_zones": [
     {
       "position": 1,
+      "team": "CD Castellón",
+      "short": "CAS",
+      "played": 17,
+      "won": 12,
+      "drawn": 4,
+      "lost": 1,
+      "goals_for": 30,
+      "goals_against": 5,
+      "goal_difference": 25,
+      "points": 40,
+      "competition_zone": "Ascenso"
+    },
+    {
+      "position": 2,
       "team": "UD Almería",
       "short": "ALM",
       "played": 17,
@@ -69,30 +83,16 @@
       "competition_zone": "Ascenso"
     },
     {
-      "position": 2,
-      "team": "CD Castellón",
-      "short": "CAS",
-      "played": 16,
-      "won": 11,
-      "drawn": 4,
-      "lost": 1,
-      "goals_for": 28,
-      "goals_against": 5,
-      "goal_difference": 23,
-      "points": 37,
-      "competition_zone": "Ascenso"
-    },
-    {
       "position": 3,
       "team": "Granada CF",
       "short": "GRA",
-      "played": 16,
+      "played": 17,
       "won": 9,
       "drawn": 4,
-      "lost": 3,
+      "lost": 4,
       "goals_for": 25,
-      "goals_against": 16,
-      "goal_difference": 9,
+      "goals_against": 18,
+      "goal_difference": 7,
       "points": 31,
       "competition_zone": "Promoción ascenso"
     },
@@ -140,29 +140,29 @@
     },
     {
       "position": 7,
-      "team": "SD Eibar",
-      "short": "EIB",
-      "played": 16,
-      "won": 8,
-      "drawn": 4,
-      "lost": 4,
-      "goals_for": 26,
-      "goals_against": 17,
-      "goal_difference": 9,
+      "team": "RCD Mallorca",
+      "short": "MLL",
+      "played": 17,
+      "won": 7,
+      "drawn": 7,
+      "lost": 3,
+      "goals_for": 19,
+      "goals_against": 11,
+      "goal_difference": 8,
       "points": 28,
       "competition_zone": ""
     },
     {
       "position": 8,
-      "team": "RCD Mallorca",
-      "short": "MLL",
-      "played": 16,
-      "won": 7,
-      "drawn": 7,
-      "lost": 2,
-      "goals_for": 19,
-      "goals_against": 10,
-      "goal_difference": 9,
+      "team": "SD Eibar",
+      "short": "EIB",
+      "played": 17,
+      "won": 8,
+      "drawn": 4,
+      "lost": 5,
+      "goals_for": 26,
+      "goals_against": 19,
+      "goal_difference": 7,
       "points": 28,
       "competition_zone": ""
     },
@@ -196,6 +196,20 @@
     },
     {
       "position": 11,
+      "team": "CD Tenerife",
+      "short": "TEN",
+      "played": 17,
+      "won": 5,
+      "drawn": 8,
+      "lost": 4,
+      "goals_for": 20,
+      "goals_against": 22,
+      "goal_difference": -2,
+      "points": 23,
+      "competition_zone": ""
+    },
+    {
+      "position": 12,
       "team": "Real Valladolid CF",
       "short": "VLL",
       "played": 17,
@@ -209,7 +223,7 @@
       "competition_zone": ""
     },
     {
-      "position": 12,
+      "position": 13,
       "team": "Real Oviedo",
       "short": "OVI",
       "played": 17,
@@ -223,7 +237,7 @@
       "competition_zone": ""
     },
     {
-      "position": 13,
+      "position": 14,
       "team": "CE Sabadell",
       "short": "SAB",
       "played": 17,
@@ -237,7 +251,7 @@
       "competition_zone": ""
     },
     {
-      "position": 14,
+      "position": 15,
       "team": "CD Eldense",
       "short": "ELD",
       "played": 17,
@@ -248,20 +262,6 @@
       "goals_against": 24,
       "goal_difference": -5,
       "points": 21,
-      "competition_zone": ""
-    },
-    {
-      "position": 15,
-      "team": "CD Tenerife",
-      "short": "TEN",
-      "played": 16,
-      "won": 4,
-      "drawn": 8,
-      "lost": 4,
-      "goals_for": 18,
-      "goals_against": 22,
-      "goal_difference": -4,
-      "points": 20,
       "competition_zone": ""
     },
     {
@@ -294,6 +294,20 @@
     },
     {
       "position": 18,
+      "team": "FC Andorra",
+      "short": "AND",
+      "played": 17,
+      "won": 5,
+      "drawn": 2,
+      "lost": 10,
+      "goals_for": 22,
+      "goals_against": 31,
+      "goal_difference": -9,
+      "points": 17,
+      "competition_zone": ""
+    },
+    {
+      "position": 19,
       "team": "R. Sociedad B",
       "short": "RSB",
       "played": 17,
@@ -304,10 +318,10 @@
       "goals_against": 30,
       "goal_difference": -10,
       "points": 16,
-      "competition_zone": ""
+      "competition_zone": "Descenso"
     },
     {
-      "position": 19,
+      "position": 20,
       "team": "Celta Fortuna",
       "short": "CEF",
       "played": 17,
@@ -321,7 +335,7 @@
       "competition_zone": "Descenso"
     },
     {
-      "position": 20,
+      "position": 21,
       "team": "Cádiz CF",
       "short": "CAD",
       "played": 17,
@@ -331,20 +345,6 @@
       "goals_for": 24,
       "goals_against": 26,
       "goal_difference": -2,
-      "points": 14,
-      "competition_zone": "Descenso"
-    },
-    {
-      "position": 21,
-      "team": "FC Andorra",
-      "short": "AND",
-      "played": 16,
-      "won": 4,
-      "drawn": 2,
-      "lost": 10,
-      "goals_for": 21,
-      "goals_against": 31,
-      "goal_difference": -10,
       "points": 14,
       "competition_zone": "Descenso"
     },
