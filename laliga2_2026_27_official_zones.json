@@ -2,12 +2,12 @@
   "source": "https://www.laliga.com/laliga-hypermotion/clasificacion",
   "season": "2026/27",
   "current_gameweek": {
-    "id": 10429,
-    "week": 17,
-    "name": "Jornada 17",
-    "shortname": "J17",
-    "date": "2026-12-06T00:00:00+00:00",
-    "highlight_note": "**Los partidos podrían sufrir modificaciones por lo que LALIGA recomienda verificar regularmente los horarios y fechas de los partidos a través de la web y de los canales oficiales de venta de entradas para estar debidamente informados de cualquier cambio que pudiera ocurrir. En caso de modificación, cancelación o suspensión de un partido por fuerza mayor o causas sobrevenidas ajenas a LALIGA que así lo justifiquen se informará a la mayor brevedad posible a través de los canales de comunicación de LALIGA.\n***Partidos sujetos a modificación en función de los emparejamientos de la 2ª eliminatoria de Copa del Rey."
+    "id": 10430,
+    "week": 18,
+    "name": "Jornada 18",
+    "shortname": "J18",
+    "date": "2026-12-13T00:00:00+00:00",
+    "highlight_note": "Los partidos podrían sufrir modificaciones por lo que LALIGA recomienda verificar regularmente los horarios y fechas de los partidos a través de la web y de los canales oficiales de venta de entradas para estar debidamente informados de cualquier cambio que pudiera ocurrir. En caso de modificación, cancelación o suspensión de un partido por fuerza mayor o causas sobrevenidas ajenas a LALIGA que así lo justifiquen se informará a la mayor brevedad posible a través de los canales de comunicación de LALIGA.\nPartidos sujetos a modificación en función del Sorteo de emparejamientos de 1/16 Copa del Rey."
   },
   "zone_colors": {
     "overall": [
@@ -26,12 +26,12 @@
     ],
     "home": [
       {
-        "competition": "Promoción ascenso",
-        "color": "#ff9692"
-      },
-      {
         "competition": "Ascenso",
         "color": "#ff4b44"
+      },
+      {
+        "competition": "Promoción ascenso",
+        "color": "#ff9692"
       },
       {
         "competition": "Descenso",
@@ -72,14 +72,14 @@
       "position": 2,
       "team": "UD Almería",
       "short": "ALM",
-      "played": 17,
+      "played": 18,
       "won": 12,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 3,
-      "goals_for": 30,
-      "goals_against": 15,
+      "goals_for": 33,
+      "goals_against": 18,
       "goal_difference": 15,
-      "points": 38,
+      "points": 39,
       "competition_zone": "Ascenso"
     },
     {
@@ -282,14 +282,14 @@
       "position": 17,
       "team": "Albacete BP",
       "short": "ALB",
-      "played": 17,
+      "played": 18,
       "won": 5,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 10,
-      "goals_for": 18,
-      "goals_against": 25,
+      "goals_for": 21,
+      "goals_against": 28,
       "goal_difference": -7,
-      "points": 17,
+      "points": 18,
       "competition_zone": ""
     },
     {

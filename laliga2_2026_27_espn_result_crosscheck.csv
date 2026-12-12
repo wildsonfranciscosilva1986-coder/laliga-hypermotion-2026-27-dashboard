@@ -186,3 +186,4 @@
 102811,17,2026-12-06,Girona FC,2,2,Real Valladolid CF,0,0,STATUS_FULL_TIME,True,401883097,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261206
 102806,17,2026-12-07,Burgos CF,4,4,Cádiz CF,3,3,STATUS_FULL_TIME,True,401882293,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261207
 102810,17,2026-12-07,Córdoba CF,4,4,UD Las Palmas,1,1,STATUS_FULL_TIME,True,401883098,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261207
+102816,18,2026-12-11,UD Almería,3,3,Albacete BP,3,3,STATUS_FULL_TIME,True,401883094,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261211

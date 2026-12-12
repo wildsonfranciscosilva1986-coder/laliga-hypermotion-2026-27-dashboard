@@ -1,32 +1,32 @@
 {
   "competition": "LALIGA HYPERMOTION / Segunda División 2026/27",
-  "cutoff": "2026-12-09 20:59 America/Sao_Paulo",
+  "cutoff": "2026-12-11 23:23 America/Sao_Paulo",
   "overview_kpis": {
     "clubs": 22,
-    "finished_fixtures": 187,
+    "finished_fixtures": 188,
     "official_fixtures": 462,
-    "total_goals": 498,
-    "btts": 94,
-    "over_2_5": 91,
+    "total_goals": 504,
+    "btts": 95,
+    "over_2_5": 92,
     "home_wins": 88,
-    "draws": 44,
+    "draws": 45,
     "away_wins": 55,
-    "average_goals_per_finished_match": 2.6631,
-    "btts_rate": 0.5027,
-    "over_2_5_rate": 0.4866,
+    "average_goals_per_finished_match": 2.6809,
+    "btts_rate": 0.5053,
+    "over_2_5_rate": 0.4894,
     "live_matches_excluded": 0
   },
-  "official_source_snapshot_retrieved": "Current LALIGA official fixture and table snapshots retrieved at 2026-12-09 20:59 America/Sao_Paulo",
+  "official_source_snapshot_retrieved": "Current LALIGA official fixture and table snapshots retrieved at 2026-12-11 23:23 America/Sao_Paulo",
   "coverage": {
     "clubs": 22,
     "matchdays": 42,
     "official_fixture_slots": 462,
     "unique_official_match_ids": 462,
     "fixture_status_counts": {
-      "finished": 187,
-      "scheduled": 275
+      "finished": 188,
+      "scheduled": 274
     },
-    "confirmed_final_scores_used": 187,
+    "confirmed_final_scores_used": 188,
     "live_matches_excluded": 0,
     "unpublished_kickoff_times": 242
   },
@@ -39,8 +39,8 @@
   },
   "independent_ESPN_crosscheck": {
     "source": "ESPN independent scoreboard API, current official final-result dates",
-    "official_final_results_checked": 187,
-    "identical_final_scores": 187,
+    "official_final_results_checked": 188,
+    "identical_final_scores": 188,
     "missing_or_different": 0,
     "independently_recomputed_ESPN_table_matches_final_only_table": 22
   },
