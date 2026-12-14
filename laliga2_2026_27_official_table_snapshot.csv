@@ -1,17 +1,17 @@
 ﻿position,team,short,played,won,drawn,lost,goals_for,goals_against,goal_difference,points,competition_zone
-1,CD Castellón,CAS,17,12,4,1,30,5,25,40,Ascenso
+1,CD Castellón,CAS,18,13,4,1,34,6,28,43,Ascenso
 2,UD Almería,ALM,18,12,3,3,33,18,15,39,Ascenso
-3,Granada CF,GRA,17,9,4,4,25,18,7,31,Promoción ascenso
-4,Girona FC,GIR,17,9,3,5,30,17,13,30,Promoción ascenso
-5,Burgos CF,BUR,17,9,3,5,25,23,2,30,Promoción ascenso
-6,Córdoba CF,COR,17,9,2,6,35,27,8,29,Promoción ascenso
-7,RCD Mallorca,MLL,17,7,7,3,19,11,8,28,
-8,SD Eibar,EIB,17,8,4,5,26,19,7,28,
+3,Granada CF,GRA,18,9,5,4,25,18,7,32,Promoción ascenso
+4,Girona FC,GIR,18,9,4,5,30,17,13,31,Promoción ascenso
+5,RCD Mallorca,MLL,18,8,7,3,20,11,9,31,Promoción ascenso
+6,Burgos CF,BUR,18,9,3,6,25,24,1,30,Promoción ascenso
+7,SD Eibar,EIB,18,8,5,5,26,19,7,29,
+8,Córdoba CF,COR,18,9,2,7,36,31,5,29,
 9,UD Las Palmas,LPA,18,8,3,7,27,28,-1,27,
-10,Real Oviedo,OVI,18,7,4,7,24,25,-1,25,
-11,Real Sporting,SPO,17,7,3,7,16,20,-4,24,
-12,CD Tenerife,TEN,17,5,8,4,20,22,-2,23,
-13,Real Valladolid CF,VLL,17,6,4,7,26,25,1,22,
+10,Real Valladolid CF,VLL,18,7,4,7,28,26,2,25,
+11,Real Oviedo,OVI,18,7,4,7,24,25,-1,25,
+12,Real Sporting,SPO,18,7,4,7,16,20,-4,25,
+13,CD Tenerife,TEN,18,5,8,5,21,24,-3,23,
 14,CE Sabadell,SAB,18,4,10,4,15,16,-1,22,
 15,CD Eldense,ELD,17,6,3,8,19,24,-5,21,
 16,CD Leganés,LEG,18,5,5,8,20,30,-10,20,

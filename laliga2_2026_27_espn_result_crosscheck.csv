@@ -191,3 +191,8 @@
 102817,18,2026-12-12,Cádiz CF,2,2,CE Sabadell,2,2,STATUS_FULL_TIME,True,401883093,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261212
 102825,18,2026-12-12,Real Oviedo,2,2,R. Sociedad B,1,1,STATUS_FULL_TIME,True,401882288,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261212
 102823,18,2026-12-12,UD Las Palmas,1,1,Celta Fortuna,1,1,STATUS_FULL_TIME,True,401883301,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261212
+102819,18,2026-12-13,SD Eibar,0,0,Real Sporting,0,0,STATUS_FULL_TIME,True,401883091,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261213
+102821,18,2026-12-13,Granada CF,0,0,Girona FC,0,0,STATUS_FULL_TIME,True,401883090,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261213
+102818,18,2026-12-13,Córdoba CF,1,1,CD Castellón,4,4,STATUS_FULL_TIME,True,401883092,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261213
+102824,18,2026-12-13,RCD Mallorca,1,1,Burgos CF,0,0,STATUS_FULL_TIME,True,401883088,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261213
+102826,18,2026-12-13,Real Valladolid CF,2,2,CD Tenerife,1,1,STATUS_FULL_TIME,True,401883087,https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261213
