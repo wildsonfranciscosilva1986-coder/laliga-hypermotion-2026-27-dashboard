@@ -2,9 +2,9 @@
 1,CD Castellón,CAS,10,7,2,1,16,5,11,23,Ascenso
 2,SD Eibar,EIB,10,5,1,4,14,11,3,16,Promoción ascenso
 3,UD Almería,ALM,9,5,1,3,12,9,3,16,Ascenso
-4,Granada CF,GRA,9,4,3,2,12,10,2,15,Promoción ascenso
+4,Granada CF,GRA,10,4,3,3,12,11,1,15,Promoción ascenso
 5,Real Sporting,SPO,9,4,2,3,9,10,-1,14,
-6,Real Oviedo,OVI,9,4,1,4,12,15,-3,13,
+6,Real Oviedo,OVI,10,4,2,4,12,15,-3,14,
 7,Córdoba CF,COR,10,3,3,4,19,20,-1,12,
 8,RCD Mallorca,MLL,10,2,6,2,5,6,-1,12,Promoción ascenso
 9,UD Las Palmas,LPA,10,4,0,6,15,20,-5,12,
@@ -14,10 +14,10 @@
 13,CE Sabadell,SAB,10,1,5,4,6,11,-5,8,
 14,R. Sociedad B,RSB,9,2,2,5,11,17,-6,8,Descenso
 15,FC Andorra,AND,9,2,2,5,11,18,-7,8,
-16,CD Leganés,LEG,9,2,2,5,8,17,-9,8,
+16,CD Leganés,LEG,10,2,2,6,8,20,-12,8,
 17,Burgos CF,BUR,8,2,1,5,7,13,-6,7,Promoción ascenso
 18,CD Eldense,ELD,9,2,1,6,5,14,-9,7,
-19,Cádiz CF,CAD,8,1,3,4,13,15,-2,6,Descenso
+19,Cádiz CF,CAD,9,1,3,5,13,16,-3,6,Descenso
 20,Celta Fortuna,CEF,9,1,3,5,9,16,-7,6,Descenso
 21,Albacete BP,ALB,10,1,3,6,9,19,-10,6,
 22,AD Ceuta FC,CEU,9,0,2,7,8,26,-18,2,Descenso

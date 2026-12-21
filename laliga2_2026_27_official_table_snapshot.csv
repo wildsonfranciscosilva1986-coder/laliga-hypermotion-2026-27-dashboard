@@ -1,23 +1,23 @@
 ﻿position,team,short,played,won,drawn,lost,goals_for,goals_against,goal_difference,points,competition_zone
-1,CD Castellón,CAS,18,13,4,1,34,6,28,43,Ascenso
+1,CD Castellón,CAS,19,14,4,1,35,6,29,46,Ascenso
 2,UD Almería,ALM,19,12,3,4,34,21,13,39,Ascenso
 3,Burgos CF,BUR,19,10,3,6,28,25,3,33,Promoción ascenso
 4,SD Eibar,EIB,19,9,5,5,28,19,9,32,Promoción ascenso
 5,RCD Mallorca,MLL,19,8,8,3,21,12,9,32,Promoción ascenso
-6,Granada CF,GRA,18,9,5,4,25,18,7,32,Promoción ascenso
+6,Granada CF,GRA,19,9,5,5,25,19,6,32,Promoción ascenso
 7,Girona FC,GIR,19,9,4,6,31,20,11,31,
 8,Córdoba CF,COR,19,9,3,7,38,33,5,30,
 9,Real Valladolid CF,VLL,19,8,4,7,31,27,4,28,
-10,UD Las Palmas,LPA,19,8,3,8,28,30,-2,27,
-11,CE Sabadell,SAB,19,5,10,4,17,17,0,25,
-12,Real Oviedo,OVI,18,7,4,7,24,25,-1,25,
-13,Real Sporting,SPO,18,7,4,7,16,20,-4,25,
-14,CD Tenerife,TEN,18,5,8,5,21,24,-3,23,
-15,CD Eldense,ELD,18,6,3,9,20,26,-6,21,
-16,FC Andorra,AND,18,6,2,10,24,32,-8,20,
-17,CD Leganés,LEG,18,5,5,8,20,30,-10,20,
+10,Real Sporting,SPO,19,8,4,7,19,20,-1,28,
+11,UD Las Palmas,LPA,19,8,3,8,28,30,-2,27,
+12,Real Oviedo,OVI,19,7,5,7,24,25,-1,26,
+13,CE Sabadell,SAB,19,5,10,4,17,17,0,25,
+14,CD Tenerife,TEN,19,5,9,5,21,24,-3,24,
+15,FC Andorra,AND,19,7,2,10,25,32,-7,23,
+16,CD Eldense,ELD,18,6,3,9,20,26,-6,21,
+17,CD Leganés,LEG,19,5,5,9,20,33,-13,20,
 18,Albacete BP,ALB,19,5,4,10,22,29,-7,19,
 19,R. Sociedad B,RSB,19,4,5,10,23,34,-11,17,Descenso
 20,Celta Fortuna,CEF,18,3,7,8,23,31,-8,16,Descenso
-21,Cádiz CF,CAD,18,3,6,9,26,28,-2,15,Descenso
+21,Cádiz CF,CAD,19,3,6,10,26,29,-3,15,Descenso
 22,AD Ceuta FC,CEU,19,1,4,14,16,43,-27,7,Descenso
